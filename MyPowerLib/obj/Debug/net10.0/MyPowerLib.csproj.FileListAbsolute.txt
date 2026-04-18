@@ -1,0 +1,11 @@
+/Users/amirarashed/RootLab/MyPowerLib/bin/Debug/net10.0/MyPowerLib.deps.json
+/Users/amirarashed/RootLab/MyPowerLib/bin/Debug/net10.0/MyPowerLib.dll
+/Users/amirarashed/RootLab/MyPowerLib/bin/Debug/net10.0/MyPowerLib.pdb
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/MyPowerLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/MyPowerLib.AssemblyInfoInputs.cache
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/MyPowerLib.AssemblyInfo.cs
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/MyPowerLib.csproj.CoreCompileInputs.cache
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/MyPowerLib.dll
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/refint/MyPowerLib.dll
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/MyPowerLib.pdb
+/Users/amirarashed/RootLab/MyPowerLib/obj/Debug/net10.0/ref/MyPowerLib.dll

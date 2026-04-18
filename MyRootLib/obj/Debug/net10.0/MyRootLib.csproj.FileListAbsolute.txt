@@ -1,0 +1,11 @@
+/Users/amirarashed/RootLab/MyRootLib/bin/Debug/net10.0/MyRootLib.deps.json
+/Users/amirarashed/RootLab/MyRootLib/bin/Debug/net10.0/MyRootLib.dll
+/Users/amirarashed/RootLab/MyRootLib/bin/Debug/net10.0/MyRootLib.pdb
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/MyRootLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/MyRootLib.AssemblyInfoInputs.cache
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/MyRootLib.AssemblyInfo.cs
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/MyRootLib.csproj.CoreCompileInputs.cache
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/MyRootLib.dll
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/refint/MyRootLib.dll
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/MyRootLib.pdb
+/Users/amirarashed/RootLab/MyRootLib/obj/Debug/net10.0/ref/MyRootLib.dll
